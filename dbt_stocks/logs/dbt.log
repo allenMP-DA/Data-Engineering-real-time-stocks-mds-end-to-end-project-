@@ -1,0 +1,47 @@
+[0m16:41:48.531276 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEAF034690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEB3572650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEB3571150>]}
+
+
+============================== 16:41:48.557347 | c9936d7d-9161-49ff-b30e-83bf5f7ffaa3 ==============================
+[0m16:41:48.557347 [info ] [MainThread]: Running with dbt=1.11.8
+[0m16:41:48.557347 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\allen\\.dbt', 'use_colors': 'True', 'invocation_command': 'dbt init dbt_stocks', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:41:48.737592 [debug] [MainThread]: Starter project path: D:\AllenMartinezPicazo\Certificates, Portfolio and Projects\Projects\Real Datasets Project\Projects\real-time-stocks-mds\venv\Lib\site-packages\dbt\include\starter_project
+[0m16:41:48.797643 [info ] [MainThread]: 
+Your new dbt project "dbt_stocks" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m16:41:48.797643 [info ] [MainThread]: Setting up your profile.
+[0m16:42:14.498796 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:42:14.498796 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:42:14.498796 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:44:22.873328 [info ] [MainThread]: Profile dbt_stocks written to C:\Users\allen\.dbt\profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m16:44:22.875456 [debug] [MainThread]: Command `dbt init` succeeded at 16:44:22.874459 after 154.42 seconds
+[0m16:44:22.875456 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEAD2E58D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEB35718D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CEB1E59350>]}
+[0m16:44:22.876459 [debug] [MainThread]: Flushing usage events
+[0m16:44:24.184772 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:23:21.483018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E22460D810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E22460F2D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E224615650>]}
+
+
+============================== 16:23:21.518174 | d5997310-90f8-42ba-ad3d-b34de6c10220 ==============================
+[0m16:23:21.518174 [info ] [MainThread]: Running with dbt=1.11.8
+[0m16:23:21.519174 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\allen\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt run', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m16:23:21.520174 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\AllenMartinezPicazo\Certificates, Portfolio and Projects\Projects\Real Datasets Project\Projects\real-time-stocks-mds\dbt_stocks\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m16:23:21.521173 [debug] [MainThread]: Command `dbt run` failed at 16:23:21.521173 after 0.14 seconds
+[0m16:23:21.522708 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E21BB28F50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E21BF4DA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E22460DC50>]}
+[0m16:23:21.523815 [debug] [MainThread]: Flushing usage events
+[0m16:23:22.929447 [debug] [MainThread]: An error was encountered while trying to flush usage events

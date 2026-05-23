@@ -1,0 +1,77 @@
+[2026-05-01T08:26:34.490+0000] {processor.py:161} INFO - Started process (PID=29) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:26:34.492+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:26:34.496+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:26:34.495+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:26:36.293+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:26:36.340+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:26:36.340+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:26:36.366+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:26:36.366+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:25:00+00:00, run_after=2026-05-01 08:26:00+00:00
+[2026-05-01T08:26:36.394+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 1.914 seconds
+[2026-05-01T08:31:39.425+0000] {processor.py:161} INFO - Started process (PID=30) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:31:39.426+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:31:39.428+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:31:39.428+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:31:40.454+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:31:40.493+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:31:40.492+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:31:40.514+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:31:40.514+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:30:00+00:00, run_after=2026-05-01 08:31:00+00:00
+[2026-05-01T08:31:40.537+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 1.120 seconds
+[2026-05-01T08:32:11.502+0000] {processor.py:161} INFO - Started process (PID=4619) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:32:11.503+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:32:11.506+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:32:11.506+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:32:12.408+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:32:12.433+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:32:12.433+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:32:12.457+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:32:12.457+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:31:00+00:00, run_after=2026-05-01 08:32:00+00:00
+[2026-05-01T08:32:12.477+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 0.984 seconds
+[2026-05-01T08:32:43.387+0000] {processor.py:161} INFO - Started process (PID=6186) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:32:43.389+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:32:43.392+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:32:43.392+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:32:44.204+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:32:44.229+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:32:44.229+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:32:44.252+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:32:44.252+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:31:00+00:00, run_after=2026-05-01 08:32:00+00:00
+[2026-05-01T08:32:44.267+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 0.887 seconds
+[2026-05-01T08:33:15.165+0000] {processor.py:161} INFO - Started process (PID=6340) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:15.167+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:33:15.170+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:15.170+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:16.043+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:16.071+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:16.070+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:33:16.094+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:16.094+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:32:00+00:00, run_after=2026-05-01 08:33:00+00:00
+[2026-05-01T08:33:16.113+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 0.958 seconds
+[2026-05-01T08:33:20.043+0000] {processor.py:161} INFO - Started process (PID=6362) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:20.044+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:33:20.049+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:20.048+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:20.978+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:21.005+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:21.004+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:33:21.027+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:21.027+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:32:00+00:00, run_after=2026-05-01 08:33:00+00:00
+[2026-05-01T08:33:21.048+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 1.013 seconds
+[2026-05-01T08:33:52.063+0000] {processor.py:161} INFO - Started process (PID=6507) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:52.065+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:33:52.068+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:52.068+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:52.876+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:33:52.902+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:52.902+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:33:52.926+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:33:52.925+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:32:00+00:00, run_after=2026-05-01 08:33:00+00:00
+[2026-05-01T08:33:52.949+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 0.895 seconds
+[2026-05-01T08:34:23.892+0000] {processor.py:161} INFO - Started process (PID=6658) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:34:23.894+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:34:23.896+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:34:23.896+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:34:24.670+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:34:24.699+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:34:24.698+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:34:24.721+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:34:24.721+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:33:00+00:00, run_after=2026-05-01 08:34:00+00:00
+[2026-05-01T08:34:24.780+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 0.897 seconds
+[2026-05-01T08:34:55.747+0000] {processor.py:161} INFO - Started process (PID=6805) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:34:55.748+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:34:55.752+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:34:55.751+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:34:56.617+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:34:56.644+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:34:56.644+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:34:56.667+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:34:56.667+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:33:00+00:00, run_after=2026-05-01 08:34:00+00:00
+[2026-05-01T08:34:56.720+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 0.985 seconds
+[2026-05-01T08:35:27.661+0000] {processor.py:161} INFO - Started process (PID=6942) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:35:27.662+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:35:27.665+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:35:27.665+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:35:28.546+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:35:28.573+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:35:28.572+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:35:28.595+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:35:28.595+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:34:00+00:00, run_after=2026-05-01 08:35:00+00:00
+[2026-05-01T08:35:28.612+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 0.960 seconds
+[2026-05-01T08:35:58.733+0000] {processor.py:161} INFO - Started process (PID=7075) to work on /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:35:58.734+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/minio_to_snowflake.py for tasks to queue
+[2026-05-01T08:35:58.738+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:35:58.737+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:35:59.538+0000] {processor.py:840} INFO - DAG(s) 'minio_to_snowflake' retrieved from /opt/airflow/dags/minio_to_snowflake.py
+[2026-05-01T08:35:59.585+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:35:59.584+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-05-01T08:35:59.623+0000] {logging_mixin.py:188} INFO - [2026-05-01T08:35:59.623+0000] {dag.py:3947} INFO - Setting next_dagrun for minio_to_snowflake to 2026-05-01 08:34:00+00:00, run_after=2026-05-01 08:35:00+00:00
+[2026-05-01T08:35:59.644+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/minio_to_snowflake.py took 0.918 seconds

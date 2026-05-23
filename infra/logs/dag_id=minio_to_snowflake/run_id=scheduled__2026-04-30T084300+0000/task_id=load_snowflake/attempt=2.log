@@ -1,0 +1,39 @@
+[2026-04-30T08:52:53.830+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-04-30T08:52:53.859+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: minio_to_snowflake.load_snowflake scheduled__2026-04-30T08:43:00+00:00 [queued]>
+[2026-04-30T08:52:53.865+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: minio_to_snowflake.load_snowflake scheduled__2026-04-30T08:43:00+00:00 [queued]>
+[2026-04-30T08:52:53.865+0000] {taskinstance.py:2306} INFO - Starting attempt 2 of 2
+[2026-04-30T08:52:53.877+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): load_snowflake> on 2026-04-30 08:43:00+00:00
+[2026-04-30T08:52:53.891+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'minio_to_snowflake', 'load_snowflake', 'scheduled__2026-04-30T08:43:00+00:00', '--job-id', '85', '--raw', '--subdir', 'DAGS_FOLDER/minio_to_snowflake.py', '--cfg-path', '/tmp/tmpqdn5kmtf']
+[2026-04-30T08:52:53.895+0000] {logging_mixin.py:188} WARNING - /home/***/.local/lib/python3.12/site-packages/***/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=1347) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-04-30T08:52:53.896+0000] {standard_task_runner.py:91} INFO - Job 85: Subtask load_snowflake
+[2026-04-30T08:52:53.896+0000] {standard_task_runner.py:64} INFO - Started process 1361 to run task
+[2026-04-30T08:52:53.968+0000] {task_command.py:426} INFO - Running <TaskInstance: minio_to_snowflake.load_snowflake scheduled__2026-04-30T08:43:00+00:00 [running]> on host fe1d7e4ab497
+[2026-04-30T08:52:54.054+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='minio_to_snowflake' AIRFLOW_CTX_TASK_ID='load_snowflake' AIRFLOW_CTX_EXECUTION_DATE='2026-04-30T08:43:00+00:00' AIRFLOW_CTX_TRY_NUMBER='2' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-04-30T08:43:00+00:00'
+[2026-04-30T08:52:54.056+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-04-30T08:52:54.069+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-04-30T08:52:54.070+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/minio_to_snowflake.py", line 51, in load_to_snowflake
+    local_files = ti.xcom_pull(task_ids="download_minio")
+                  ^^
+NameError: name 'ti' is not defined
+[2026-04-30T08:52:54.088+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=minio_to_snowflake, task_id=load_snowflake, run_id=scheduled__2026-04-30T08:43:00+00:00, execution_date=20260430T084300, start_date=20260430T085253, end_date=20260430T085254
+[2026-04-30T08:52:54.101+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 85 for task load_snowflake (name 'ti' is not defined; 1361)
+[2026-04-30T08:52:54.154+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-04-30T08:52:54.170+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-04-30T08:52:54.172+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
